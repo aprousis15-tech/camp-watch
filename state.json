@@ -1,15 +1,5 @@
 {
   "notified": {
-    "hc:california-cuyama-badlands-388lhwwr:A:2026-05-22:2026-05-24": "2026-11-29T01:55:46.137Z",
-    "hc:california-jug-handle-creek-nature-center-3xryhjnk:A:2026-05-22:2026-05-24": "2026-11-29T01:55:46.137Z",
-    "hc:california-splitrock-farm-and-retreat-5x5hl905:A:2026-05-22:2026-05-24": "2026-11-29T01:55:46.137Z",
-    "hc:california-mystic-forest-campground-88lhqen5:A:2026-05-22:2026-05-24": "2026-11-29T01:55:46.137Z",
-    "hc:california-cuyama-badlands-388lhwwr:B:2026-05-29:2026-05-31": "2026-11-29T01:55:46.137Z",
-    "hc:california-jug-handle-creek-nature-center-3xryhjnk:B:2026-05-29:2026-05-31": "2026-11-29T01:55:46.137Z",
-    "hc:california-splitrock-farm-and-retreat-5x5hl905:B:2026-05-29:2026-05-31": "2026-11-29T01:55:46.137Z",
-    "hc:california-mystic-forest-campground-88lhqen5:B:2026-05-29:2026-05-31": "2026-11-29T01:55:46.137Z",
-    "hc:california-kosk-creek-campgrounds-nelhl9k9:B:2026-05-29:2026-05-31": "2026-11-29T01:55:46.137Z",
-    "hc:california-the-ranch-at-cross-road-dw9hwkk7:B:2026-05-29:2026-05-31": "2026-11-29T01:55:46.137Z",
     "hc:california-hideout-mountain-lodge-qeohj079:A:2026-05-22:2026-05-24": "2026-11-30T00:10:27.031Z",
     "hc:california-hideout-mountain-lodge-qeohj079:B:2026-05-29:2026-05-31": "2026-11-30T00:10:27.031Z",
     "hc:california-the-secret-gardens-by-the-bay-6p0h075e:A:2026-05-22:2026-05-24": "2026-11-30T20:46:22.167Z",
@@ -19,6 +9,8 @@
     "hc:california-the-sunrise-sanctuary-2ejhklr6:A:2026-05-22:2026-05-24": "2026-12-07T22:26:49.255Z",
     "hc:california-the-sunrise-sanctuary-2ejhklr6:B:2026-05-29:2026-05-31": "2026-12-07T22:26:49.255Z",
     "hc:california-camp-jade-river-zwjhro9q:A:2026-05-22:2026-05-24": "2026-12-08T19:57:48.016Z",
-    "hc:california-camp-jade-river-zwjhro9q:B:2026-05-29:2026-05-31": "2026-12-08T19:57:48.016Z"
+    "hc:california-camp-jade-river-zwjhro9q:B:2026-05-29:2026-05-31": "2026-12-08T19:57:48.016Z",
+    "hc:california-jug-handle-creek-nature-center-3xryhjnk:B:2026-05-29:2026-05-31": "2026-12-13T10:15:32.779Z",
+    "hc:california-the-ranch-at-cross-road-dw9hwkk7:B:2026-05-29:2026-05-31": "2026-12-13T10:15:32.779Z"
   }
 }
