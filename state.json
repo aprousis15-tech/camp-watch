@@ -1,9 +1,5 @@
 {
   "notified": {
-    "hc:california-mystic-forest-campground-88lhqen5:A:2026-05-22:2026-05-24": "2026-12-14T16:33:44.594Z",
-    "hc:california-splitrock-farm-and-retreat-5x5hl905:B:2026-05-29:2026-05-31": "2026-12-14T16:33:44.594Z",
-    "hc:california-mystic-forest-campground-88lhqen5:B:2026-05-29:2026-05-31": "2026-12-14T16:33:44.594Z",
-    "hc:california-kosk-creek-campgrounds-nelhl9k9:B:2026-05-29:2026-05-31": "2026-12-14T16:33:44.594Z",
     "hc:california-the-secret-gardens-by-the-bay-6p0h075e:B:2026-05-29:2026-05-31": "2026-12-15T13:01:20.457Z",
     "hc:california-cuyama-badlands-388lhwwr:B:2026-05-29:2026-05-31": "2026-12-16T06:17:50.127Z",
     "hc:california-jug-handle-creek-nature-center-3xryhjnk:A:2026-05-22:2026-05-24": "2026-12-16T17:14:19.988Z",
@@ -14,6 +10,9 @@
     "hc:california-topanga-oasis-v1qhz1x0:A:2026-05-22:2026-05-24": "2026-12-21T23:47:25.585Z",
     "hc:california-topanga-oasis-v1qhz1x0:B:2026-05-29:2026-05-31": "2026-12-21T23:47:25.585Z",
     "hc:california-enney-s-ranch-6p0h29wo:A:2026-05-22:2026-05-24": "2026-12-22T04:19:47.700Z",
-    "hc:california-jug-handle-creek-nature-center-3xryhjnk:B:2026-05-29:2026-05-31": "2026-12-27T12:06:10.701Z"
+    "hc:california-jug-handle-creek-nature-center-3xryhjnk:B:2026-05-29:2026-05-31": "2026-12-27T12:06:10.701Z",
+    "hc:california-splitrock-farm-and-retreat-5x5hl905:A:2026-05-22:2026-05-24": "2026-12-28T19:37:46.477Z",
+    "hc:california-splitrock-farm-and-retreat-5x5hl905:B:2026-05-29:2026-05-31": "2026-12-28T19:37:46.477Z",
+    "hc:california-kosk-creek-campgrounds-nelhl9k9:B:2026-05-29:2026-05-31": "2026-12-28T19:37:46.477Z"
   }
 }
