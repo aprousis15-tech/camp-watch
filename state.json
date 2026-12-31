@@ -1,8 +1,5 @@
 {
   "notified": {
-    "hc:california-cuyama-badlands-388lhwwr:A:2026-05-22:2026-05-24": "2026-12-16T23:33:05.972Z",
-    "hc:california-the-secret-gardens-by-the-bay-6p0h075e:A:2026-05-22:2026-05-24": "2026-12-16T23:33:05.972Z",
-    "hc:california-mineral-spring-date-farm-nelh6jm7:B:2026-05-29:2026-05-31": "2026-12-16T23:33:05.972Z",
     "hc:california-boulder-gardens-sanctuary-r57h9rpy:B:2026-05-29:2026-05-31": "2026-12-18T23:47:59.103Z",
     "hc:california-topanga-oasis-v1qhz1x0:A:2026-05-22:2026-05-24": "2026-12-21T23:47:25.585Z",
     "hc:california-topanga-oasis-v1qhz1x0:B:2026-05-29:2026-05-31": "2026-12-21T23:47:25.585Z",
@@ -14,6 +11,8 @@
     "hc:california-mystic-forest-campground-88lhqen5:B:2026-05-29:2026-05-31": "2026-12-29T17:49:51.596Z",
     "hc:california-the-secret-gardens-by-the-bay-6p0h075e:B:2026-05-29:2026-05-31": "2026-12-29T22:59:33.441Z",
     "hc:california-mystic-forest-campground-88lhqen5:A:2026-05-22:2026-05-24": "2026-12-30T03:13:03.139Z",
-    "hc:california-cuyama-badlands-388lhwwr:B:2026-05-29:2026-05-31": "2026-12-30T10:41:59.427Z"
+    "hc:california-cuyama-badlands-388lhwwr:B:2026-05-29:2026-05-31": "2026-12-30T10:41:59.427Z",
+    "hc:california-cuyama-badlands-388lhwwr:A:2026-05-22:2026-05-24": "2026-12-31T03:50:42.951Z",
+    "hc:california-the-secret-gardens-by-the-bay-6p0h075e:A:2026-05-22:2026-05-24": "2026-12-31T03:50:42.951Z"
   }
 }
